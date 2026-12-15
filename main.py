@@ -1,7 +1,7 @@
 import os
 
 ENTRY = "It's 5 a.m. — your 'one more episode' from midnight just sent me to collect the debt."
-MAX_CHARS = 140  # the gate accepts 1..140 characters
+MAX_CHARS = 140  # gate: 1..140 characters
 
 
 def entry_text():
